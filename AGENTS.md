@@ -143,6 +143,14 @@ README 只放最基本的三件事：这是什么、怎么部署或安装、怎�
 故意砍掉真实角落（全局锁、O(n²) 扫描、启发式猜断）时，用 `ponytail:` 前缀注释写清上限和升级路径。
 前缀必须是 `ponytail:`——`/ponytail-debt` 只扫这个前缀，写成 `ceiling:` 或 `TODO:` 就收不进账本。
 
+## Windows 环境
+
+命令走 PowerShell 7（`pwsh`）——本机是 `C:\Program Files\PowerShell\7\pwsh.exe`，7.6.10。
+不要调 Windows PowerShell 5.1（`C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe`），两套并存但只用 7。
+
+写脚本按 7 的语法：`??` / `?.` / `ForEach-Object -Parallel`、UTF-8 默认、`Get-ChildItem -File` 等新参数。
+确实只有 5.1 才有的能力（个别旧 cmdlet）时，说明理由再降级。
+
 ## 优先级与冲突裁决
 
 更具体的指令优先：仓库自带的 `AGENTS.md`、当前会话的规则、用户的直接要求，都覆盖本文件。

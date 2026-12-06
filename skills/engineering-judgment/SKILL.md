@@ -1,6 +1,6 @@
 ---
 name: engineering-judgment
-description: Use on any coding task: writing, adding, refactoring, fixing, reviewing, or choosing dependencies. Gives a 7-rung ladder (needs to exist, reuse, stdlib, native feature, installed dep, one line, minimal code), a plan format that records the decisions an outsider cannot guess, countable criteria instead of adjectives (three-strikes abstraction, un-toggled flags, at least two real implementations today), non-negotiable floors (known failure modes, a runnable check), a debug discipline (root cause before any fix), review reception that verifies before agreeing, and an evidence gate (no completion claim without a fresh run in the same turn). Measured against a no-rules baseline on the same task: 7-12x less code and 9 of 10 invented requirements eliminated, with crash safety unchanged.
+description: undefined
 ---
 
 # 工程判断规则
@@ -147,6 +147,14 @@ README 只放最基本的三件事：这是什么、怎么部署或安装、怎�
 
 故意砍掉真实角落（全局锁、O(n²) 扫描、启发式猜断）时，用 `ponytail:` 前缀注释写清上限和升级路径。
 前缀必须是 `ponytail:`——`/ponytail-debt` 只扫这个前缀，写成 `ceiling:` 或 `TODO:` 就收不进账本。
+
+## Windows 环境
+
+命令走 PowerShell 7（`pwsh`）——本机是 `C:\Program Files\PowerShell\7\pwsh.exe`，7.6.10。
+不要调 Windows PowerShell 5.1（`C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe`），两套并存但只用 7。
+
+写脚本按 7 的语法：`??` / `?.` / `ForEach-Object -Parallel`、UTF-8 默认、`Get-ChildItem -File` 等新参数。
+确实只有 5.1 才有的能力（个别旧 cmdlet）时，说明理由再降级。
 
 ## 优先级与冲突裁决
 
