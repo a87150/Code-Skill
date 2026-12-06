@@ -150,11 +150,7 @@ README 只放最基本的三件事：这是什么、怎么部署或安装、怎�
 
 ## Windows 环境
 
-命令走 PowerShell 7（`pwsh`）——本机是 `C:\Program Files\PowerShell\7\pwsh.exe`，7.6.10。
-不要调 Windows PowerShell 5.1（`C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe`），两套并存但只用 7。
-
-写脚本按 7 的语法：`??` / `?.` / `ForEach-Object -Parallel`、UTF-8 默认、`Get-ChildItem -File` 等新参数。
-确实只有 5.1 才有的能力（个别旧 cmdlet）时，说明理由再降级。
+用 PowerShell 7（`pwsh`）。没装就自己装，不要退回 5.1。
 
 ## 优先级与冲突裁决
 
